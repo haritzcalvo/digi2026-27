@@ -1,0 +1,48 @@
+{
+  "Identificador": "BI-003",
+  "Nombre": "Estacion Norte",
+  "Estado": "Operativa",
+  "Reserva previa": true,
+  "Ultima actualizacion": "2026-12-10",
+  "Ubicacion": {
+    "Direccion":"Avn/libertad 10",
+    "Ciudad": "Irun",
+    "Zona": "Norte"
+  },
+  "Tarifas": {
+    "Moneda":"EUR",
+    "Precio_desbloqueo": 2
+  },
+  "Bicicletas": [
+    {
+      "Bicicleta": {
+        "Codigo": "porche1234",
+        "Modelo": "porche_bike",
+        "Tipo": "urbana"
+      },
+      "Estado": "disponible",
+      "Bateria_pct": 100,
+      "precio_minuto": 3
+    },
+    {
+      "Bicicleta": {
+        "Codigo": "bike3456",
+        "Modelo": "ultra_bike",
+        "Tipo": "cargo"
+      },
+      "Estado": "en_uso",
+      "Bateria_pct": 50,
+      "precio_minuto": 1
+    },
+    {
+      "Bicicleta": {
+        "Codigo": "canon2007",
+        "Modelo": "Canon ultra",
+        "Tipo": "Deportiva"
+      },
+      "Estado": "mantenimiento",
+      "Bateria_pct": 10,
+      "precio_minuto": 2
+    }
+  ]
+}
